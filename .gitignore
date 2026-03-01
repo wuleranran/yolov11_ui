@@ -1,0 +1,12 @@
+# 忽略运行产物
+runs/
+
+# 忽略权重文件（核心）
+weight/*.pt
+
+# 忽略IDE配置
+.idea/
+
+# 忽略Python缓存文件
+__pycache__/
+*.pyc
